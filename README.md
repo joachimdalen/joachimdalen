@@ -1,7 +1,5 @@
 <img  src="./assets/github-header-banner.png"/>
 </br>
-</br>
-</br>
 <img align="right" width="400" height="165" src="https://github-stats-extended.vercel.app/api?username=joachimdalen&show_icons=true&include_all_commits=true&theme=github_dark_dimmed"/>
 
 I am a **Cloud Solutions Architect** passionate about building scalable infrastructure, improving Developer Experience (DevEx), and automating the mundane.
